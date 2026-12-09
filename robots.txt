@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /supabase/
 
-Sitemap: https://docufastindia.com/sitemap.xml
+Sitemap: https://www.docufastindia.com/sitemap.xml
